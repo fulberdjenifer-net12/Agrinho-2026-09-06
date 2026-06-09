@@ -1,0 +1,104 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f9f4; /* Verde bem clarinho de fundo */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header (Topo) */
+header {
+    background-color: #2e6f40; /* Verde folha escuro */
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* Container Principal */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.introducao {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.introducao h2 {
+    color: #2e6f40;
+    margin-bottom: 10px;
+}
+
+/* Grid de Cards (Layout) */
+.tutoriais-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Estilo dos Cards */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 5px solid #8bc34a; /* Detalhe em verde claro */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card h3 {
+    color: #2e6f40;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    background-color: #2e6f40;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #1e4a2a; /* Verde mais escuro ao passar o mouse */
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e4a2a;
+    color: white;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
