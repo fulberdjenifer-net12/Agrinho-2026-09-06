@@ -6,18 +6,23 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
+/* Deixa a rolagem da página suave ao clicar nos links */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: #f4f9f4; /* Verde bem clarinho de fundo */
+    background-color: #f4f9f4; 
     color: #333;
     line-height: 1.6;
 }
 
 /* Header (Topo) */
 header {
-    background-color: #2e6f40; /* Verde folha escuro */
+    background-color: #2e6f40; 
     color: white;
     text-align: center;
-    padding: 40px 20px;
+    padding: 50px 20px;
 }
 
 header h1 {
@@ -47,42 +52,56 @@ header p {
     margin-bottom: 10px;
 }
 
-/* Grid de Cards (Layout) */
+/* Grid de Cards */
 .tutoriais-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
+    gap: 25px;
+    margin-bottom: 60px;
 }
 
-/* Estilo dos Cards */
+/* Estilo dos Cards com Imagem */
 .card {
     background: white;
-    padding: 25px;
     border-radius: 8px;
-    border-top: 5px solid #8bc34a; /* Detalhe em verde claro */
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden; /* Garante que a imagem siga a curva da borda do card */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer */
+}
+
+.card-body {
+    padding: 20px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    flex-grow: 1;
 }
 
 .card h3 {
     color: #2e6f40;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .card p {
-    margin-bottom: 15px;
+    margin-bottom: 20px;
     font-size: 0.95rem;
+    color: #555;
 }
 
 /* Botões */
 .btn {
-    display: inline-block;
+    display: block;
     background-color: #2e6f40;
     color: white;
     text-align: center;
-    padding: 10px;
+    padding: 12px;
     text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
@@ -90,15 +109,70 @@ header p {
 }
 
 .btn:hover {
-    background-color: #1e4a2a; /* Verde mais escuro ao passar o mouse */
+    background-color: #1e4a2a;
+}
+
+/* Seção de Conteúdo dos Tutoriais */
+.secao-tutoriais {
+    margin-top: 50px;
+}
+
+.tutorial-conteudo {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border-left: 6px solid #2e6f40;
+    /* Espaço extra no topo para quando a âncora alinhar na tela */
+    scroll-margin-top: 30px; 
+}
+
+.tutorial-conteudo h2 {
+    color: #2e6f40;
+    margin-bottom: 15px;
+}
+
+.tutorial-conteudo h3 {
+    margin: 20px 0 10px 0;
+    color: #1e4a2a;
+}
+
+.tutorial-conteudo ol {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.tutorial-conteudo li {
+    margin-bottom: 10px;
+}
+
+/* Destaque para o benefício sustentável */
+.beneficio-verde {
+    background-color: #e8f5e9;
+    padding: 15px;
+    border-radius: 5px;
+    color: #2e7d32;
+    font-size: 1rem;
+}
+
+/* Seção de Créditos */
+.creditos {
+    background-color: #eee;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 50px;
+    text-align: center;
 }
 
 /* Rodapé */
 footer {
     text-align: center;
-    padding: 20px;
+    padding: 25px;
     background-color: #1e4a2a;
     color: white;
-    margin-top: 40px;
+    margin-top: 50px;
     font-size: 0.9rem;
 }

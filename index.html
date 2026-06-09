@@ -23,27 +23,82 @@
         <div class="tutoriais-grid">
             
             <article class="card">
-                <h3>1. Sensores de Solo (IoT)</h3>
-                <p><strong>O que faz:</strong> Mede a umidade do solo em tempo real.</p>
-                <p><strong>Vantagem Ambiental:</strong> Evita o desperdício de água, irrigando apenas quando necessário.</p>
-                <a href="#" class="btn">Ler Tutorial</a>
+                <img src="https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=500&q=80" alt="Sensor de solo no campo" class="card-img">
+                <div class="card-body">
+                    <h3>1. Sensores de Solo (IoT)</h3>
+                    <p>Mede a umidade do solo em tempo real, evitando o desperdício de água na irrigação.</p>
+                    <a href="#tutorial-sensores" class="btn">Ver Tutorial</a>
+                </div>
             </article>
 
             <article class="card">
-                <h3>2. Drones e Imagens Aéreas</h3>
-                <p><strong>O que faz:</strong> Mapeia pragas e falhas na lavoura através de fotos.</p>
-                <p><strong>Vantagem Ambiental:</strong> Reduz a aplicação de defensivos agrícolas, aplicando apenas onde há necessidade.</p>
-                <a href="#" class="btn">Ler Tutorial</a>
+                <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=500&q=80" alt="Drone voando sobre plantação" class="card-img">
+                <div class="card-body">
+                    <h3>2. Drones e Imagens</h3>
+                    <p>Mapeia pragas na lavoura, reduzindo a aplicação excessiva de defensivos agrícolas.</p>
+                    <a href="#tutorial-drones" class="btn">Ver Tutorial</a>
+                </div>
             </article>
 
             <article class="card">
-                <h3>3. Energia Solar no Agro</h3>
-                <p><strong>O que faz:</strong> Alimenta sistemas de irrigação e cercas elétricas.</p>
-                <p><strong>Vantagem Ambiental:</strong> Utiliza uma fonte de energia limpa e 100% renovável.</p>
-                <a href="#" class="btn">Ler Tutorial</a>
+                <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=500&q=80" alt="Placas de energia solar em uma fazenda" class="card-img">
+                <div class="card-body">
+                    <h3>3. Energia Solar</h3>
+                    <p>Alimenta sistemas do campo utilizando uma fonte limpa e 100% renovável.</p>
+                    <a href="#tutorial-solar" class="btn">Ver Tutorial</a>
+                </div>
             </article>
 
         </div>
+
+        <section class="secao-tutoriais">
+            
+            <div id="tutorial-sensores" class="tutorial-conteudo">
+                <h2>Tutorial: Como Implementar Sensores de Solo (IoT)</h2>
+                <p>Os sensores de Internet das Coisas (IoT) coletam dados sobre a umidade e temperatura do solo, enviando as informações direto para o celular do produtor.</p>
+                <h3>Passo a Passo:</h3>
+                <ol>
+                    <li>Escolha sensores compatíveis com redes de longo alcance (como a tecnologia LoRaWAN, ideal para o campo).</li>
+                    <li>Instale as sondas na profundidade das raízes da sua cultura principal.</li>
+                    <li>Conecte o sensor a um aplicativo de monitoramento agrícola.</li>
+                    <li>Configure alertas: o sistema só deve ligar os irrigadores automáticos quando a umidade atingir o nível mínimo crítico.</li>
+                </ol>
+                <p class="beneficio-verde">🌱 <strong>Impacto Sustentável:</strong> Redução de até 40% no consumo de água e energia elétrica das bombas de irrigação.</p>
+            </div>
+
+            <div id="tutorial-drones" class="tutorial-conteudo">
+                <h2>Tutorial: Uso de Drones para Redução de Insumos</h2>
+                <p>Os drones equipados com câmeras especiais (multiespectrais) conseguem enxergar a saúde das plantas antes mesmo que o olho humano perceba a presença de doenças.</p>
+                <h3>Passo a Passo:</h3>
+                <ol>
+                    <li>Planeje o plano de voo do drone utilizando softwares de mapeamento agrícola.</li>
+                    <li>Realize o voo de monitoramento preferencialmente em horários com sol a pino para evitar sombras nas imagens.</li>
+                    <li>Processe as fotos para gerar um "mapa de aplicação localizada".</li>
+                    <li>Insira esse mapa no computador de bordo do trator/pulverizador para aplicar produtos apenas onde o drone detectou falhas.</li>
+                </ol>
+                <p class="beneficio-verde">🐛 <strong>Impacto Sustentável:</strong> Menos poluição do solo e dos lençóis freáticos ao evitar a aplicação de químicos em áreas saudáveis.</p>
+            </div>
+
+            <div id="tutorial-solar" class="tutorial-conteudo">
+                <h2>Tutorial: Planejamento de Energia Solar no Agro</h2>
+                <p>A energia solar fotovoltaica permite que propriedades isoladas tenham eletricidade para bombear água, iluminar galpões e alimentar cercas elétricas sem depender de combustíveis fósseis.</p>
+                <h3>Passo a Passo:</h3>
+                <ol>
+                    <li>Calcule a demanda elétrica dos seus equipamentos de campo em Watts.</li>
+                    <li>Instale as placas solares em áreas livres de sombras (como telhados de galpões ou estruturas fixas no chão).</li>
+                    <li>Utilize inversores de frequência adequados para o campo, que suportam poeira e variações de temperatura.</li>
+                    <li>Para sistemas de irrigação, prefira o bombeamento direto durante o dia para evitar o custo com baterias químicas poluentes.</li>
+                </ol>
+                <p class="beneficio-verde">☀️ <strong>Impacto Sustentável:</strong> Substitui o uso de geradores a diesel, zerando a emissão de gases poluentes nessas atividades.</p>
+            </div>
+
+        </section>
+
+        <section class="creditos">
+            <h3>Créditos das Imagens</h3>
+            <p>Imagens gratuitas fornecidas por <strong>Unsplash</strong>. Autores: Gabriel Jimenez (Sensores), Karl Greif (Drone) e Vivint Solar (Energia Solar).</p>
+        </section>
+
     </main>
 
     <footer>
